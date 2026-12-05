@@ -13,7 +13,7 @@
     "./spine-calculator": "./spine-calculator.ts"
   },
   "dependencies": {
-    "fast-xml-parser": "^5.12.0",
+    "fast-xml-parser": "^5.12.1",
     "jszip": "^3.10.1"
   }
 }
