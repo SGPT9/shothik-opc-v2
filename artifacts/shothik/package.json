@@ -84,7 +84,7 @@
     "zod": "catalog:"
   },
   "dependencies": {
-    "@casl/ability": "^7.0.1",
+    "@casl/ability": "^7.1.4",
     "@fortune-sheet/react": "^1.0.4",
     "@insforge/sdk": "^1.5.2",
     "@logto/react": "^4.0.14",
