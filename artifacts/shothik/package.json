@@ -113,7 +113,7 @@
     "@tiptap/extension-text": "^3.35.0",
     "@tiptap/extension-text-align": "^3.29.2",
     "@tiptap/extension-typography": "^3.35.0",
-    "@tiptap/extension-underline": "^3.29.2",
+    "@tiptap/extension-underline": "^3.35.1",
     "@tiptap/extensions": "^3.29.2",
     "@tiptap/pm": "^3.29.2",
     "@tiptap/react": "^3.29.2",
